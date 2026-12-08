@@ -20,4 +20,4 @@ HTML5 and CSS3 (Flexbox, Grid, transitions).
 
 ## Author
 
-**Hardik Rawat**, B.Tech Electronics & Telecommunication, SIES Graduate School of Technology · [GitHub](https://github.com/hardikrawat910-byte)
+**Hardik Rawat** · [GitHub](https://github.com/hardikrawat910-byte)
